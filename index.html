@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Business Name | Custom Woodworking &amp; Millwork</title>
-  <meta name="description" content="Handcrafted custom furniture, cabinetry, built-ins and architectural millwork.">
+  <title>Top Notch Architectural Millwork | Massachusetts</title>
+  <meta name="description" content="Top Notch Architectural Millwork: custom millwork, cabinetry, built-ins and woodworking in Massachusetts.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #faf6f0;
       --surface: #ffffff;
       --ink: #2b2118;
       --muted: #6b5d50;
-      --accent: #9a5b2c;
-      --accent-dark: #7a4520;
-      --dark: #241a12;
+      --accent: #2453a4;
+      --accent-dark: #1b3f80;
+      --dark: #1f272e;
       --line: #e6dccf;
       --radius: 10px;
     }
@@ -44,14 +44,19 @@
     /* Header */
     header {
       position: sticky; top: 0; z-index: 10;
-      background: rgba(36, 26, 18, .94); backdrop-filter: blur(6px);
+      background: rgba(255,255,255,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line);
     }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-    .logo { font-family: Fraunces, serif; font-weight: 700; font-size: 1.25rem; color: #f5ebdd; text-decoration: none; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 76px; gap: 16px; }
+    .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #26323b; font-family: Montserrat, sans-serif; line-height: 1; }
+    .logo svg { flex: none; }
+    .logo .t1 { display: block; font-size: .6rem; font-weight: 600; letter-spacing: .18em; color: #26323b; margin-bottom: 3px; }
+    .logo .t2 { display: block; font-size: .78rem; font-weight: 800; color: var(--accent); letter-spacing: .01em; }
+    .logo .t3 { display: block; font-size: 1.32rem; font-weight: 800; color: var(--accent); letter-spacing: .02em; }
     .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
-    .nav ul a { color: #e8dccb; text-decoration: none; font-size: .95rem; }
-    .nav ul a:hover { color: #fff; }
-    @media (max-width: 720px) { .nav ul { display: none; } }
+    .nav ul a { color: #3a4650; text-decoration: none; font-size: .95rem; font-weight: 500; }
+    .nav ul a:hover { color: var(--accent); }
+    @media (max-width: 860px) { .nav ul { display: none; } }
+    @media (max-width: 400px) { .nav .btn.small { display: none; } }
 
     .btn {
       display: inline-block; padding: 14px 26px; border-radius: 999px;
@@ -73,7 +78,7 @@
     .hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); max-width: 760px; }
     .hero p { font-size: 1.15rem; max-width: 560px; color: #e3d4bf; margin: 0 0 2em; }
     .hero .actions { display: flex; flex-wrap: wrap; gap: 14px; }
-    .hero .eyebrow { color: #d9a373; }
+    .hero .eyebrow { color: #8fb3f0; }
 
     /* Services */
     .grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 44px; }
@@ -82,7 +87,7 @@
       padding: 28px;
     }
     .card .icon {
-      width: 46px; height: 46px; border-radius: 10px; background: #f3e6d6;
+      width: 46px; height: 46px; border-radius: 10px; background: #e6edf8;
       display: grid; place-items: center; margin-bottom: 16px; color: var(--accent);
     }
     .card p { color: var(--muted); margin: 0; }
@@ -126,21 +131,28 @@
     /* Contact */
     .contact { background: var(--dark); color: #f5ebdd; text-align: center; }
     .contact .lead { color: #d6c6b1; margin: 0 auto 36px; }
-    .contact .eyebrow { color: #d9a373; }
+    .contact .eyebrow { color: #8fb3f0; }
     .contact-info {
       display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 40px;
       margin-top: 40px; color: #d6c6b1;
     }
     .contact-info a { color: #f5ebdd; }
 
-    footer { background: #1b130d; color: #9c8b78; font-size: .88rem; padding: 26px 0; text-align: center; }
+    footer { background: #171d22; color: #9c8b78; font-size: .88rem; padding: 26px 0; text-align: center; }
   </style>
 </head>
 <body>
 
   <header>
     <div class="wrap nav">
-      <a class="logo" href="#">Your Business Name</a>
+      <a class="logo" href="#" aria-label="Top Notch Architectural Millwork">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#26323b" stroke-width="1.6" aria-hidden="true">
+          <path d="M3 13h34M3 30h34M8 6v32M32 9v29" stroke-width="1"/>
+          <path d="M10 38V14l9-9 9 9v24" stroke-width="2.4"/>
+          <path d="M13 38V18l4-3v23z" fill="#26323b"/>
+        </svg>
+        <span><span class="t1">TOP NOTCH</span><span class="t2">ARCHITECTURAL</span><span class="t3">MILLWORK</span></span>
+      </a>
       <ul>
         <li><a href="#services">Services</a></li>
         <li><a href="#work">Our Work</a></li>
@@ -153,9 +165,9 @@
 
   <section class="hero">
     <div class="wrap">
-      <div class="eyebrow">Custom Woodworking &amp; Millwork</div>
+      <div class="eyebrow">Architectural Millwork &amp; Woodworking · Massachusetts</div>
       <h1>Built by hand. Made to last generations.</h1>
-      <p>Custom furniture, cabinetry, built-ins and architectural millwork, designed around your home and crafted one piece at a time.</p>
+      <p>Top Notch Architectural Millwork builds custom trim, cabinetry, built-ins and furniture for homes and builders across Massachusetts, crafted one piece at a time.</p>
       <div class="actions">
         <a class="btn" href="#contact">Start Your Project</a>
         <a class="btn ghost" href="#work">See Our Work</a>
@@ -224,8 +236,8 @@
       <div class="photo w2"><span>Photo of you in the shop</span></div>
       <div>
         <div class="eyebrow">About</div>
-        <h2>A one-person shop with a lifelong love of wood.</h2>
-        <p class="lead">Hi, I'm [Your Name]. I've been building furniture and millwork for [X] years in [Your Town]. Every piece that leaves my shop is cut, joined and finished by hand. No shortcuts, no particleboard, just honest materials and careful work.</p>
+        <h2>Top-notch work, start to finish.</h2>
+        <p class="lead">Hi, I'm [Your Name]. I've been building furniture and millwork for [X] years here in Massachusetts. Every piece that leaves my shop is cut, joined and finished by hand. No shortcuts, no particleboard, just honest materials and careful work.</p>
         <p class="lead">I work directly with homeowners, builders and designers, so you always talk to the person actually building your project.</p>
         <div class="stats">
           <div><strong>[X]+</strong><span>Years experience</span></div>
@@ -258,13 +270,13 @@
       <div class="contact-info">
         <div>Phone: <a href="tel:+15555555555">(555) 555-5555</a></div>
         <div>Email: <a href="mailto:you@example.com">you@example.com</a></div>
-        <div>Serving [Your Town] &amp; surrounding areas</div>
+        <div>Serving Massachusetts</div>
       </div>
     </div>
   </section>
 
   <footer>
-    <div class="wrap">&copy; <span id="year">2026</span> Your Business Name. All rights reserved.</div>
+    <div class="wrap">&copy; <span id="year">2026</span> Top Notch Architectural Millwork. All rights reserved.</div>
   </footer>
 
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
